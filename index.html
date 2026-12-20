@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Муленко Станіслав Сергійович">
+  <title>Найспекотніший день – Лабораторна робота №3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Лабораторна робота №3. JavaScript і DOM</h1>
+    <p>Варіант 1. Студент: Муленко Станіслав, група КІУКІу-25-1.</p>
+
+    <section class="card">
+      <h2>Завдання</h2>
+      <p>Є сторінка з даними про температуру повітря. Написати сценарій, що виводить інформацію
+        про найбільш спекотний день – його дату і відповідну температуру.</p>
+    </section>
+
+    <section class="card">
+      <h2>Спосіб 1. Сценарій у складі сторінки</h2>
+      <p>До сторінки з даними підключено файл <code>script.js</code>. Після натискання кнопки
+        сценарій проходить по всіх рядках таблиці (<code>table.rows</code>), зчитує значення
+        стовпця <b>TMPMAX</b>, знаходить максимум, підсвічує рядок і виводить результат.</p>
+      <p><a class="go" href="meteo.html">Відкрити сторінку з даними &rarr;</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Спосіб 2. Букмарклет</h2>
+      <p>Перетягніть кнопку нижче на панель закладок браузера, відкрийте
+        <a href="https://knureigs.github.io/itech/lb/ITech1_JS/ITech1_LabJS_meteo_kh.htm">оригінальну
+        сторінку з даними</a> і натисніть на закладку. Результат з’явиться у діалоговому вікні.</p>
+      <p><a class="bookmarklet" href="javascript:(function(){var r=document.querySelectorAll('tr'),h=r[0].cells,c=-1,d=-1;for(var i=0;i<h.length;i++){var t=h[i].textContent.trim();if(t=='TMPMAX'&&c<0)c=i;if(t=='DATE_OBS')d=i;}var m=-Infinity,ds=[];for(var j=1;j<r.length;j++){var s=r[j].cells[c].textContent.trim();if(s==='')continue;var v=parseFloat(s);if(v>m){m=v;ds=[r[j].cells[d].textContent];}else if(v===m){ds.push(r[j].cells[d].textContent);}}alert('Найспекотніший день: '+ds.join(', ')+'\nТемпература: '+m+' °C');})();">Найспекотніший день</a></p>
+      <p>Код букмарклету – це той самий алгоритм пошуку максимуму, записаний в один рядок
+        у вигляді самовиклику анонімної функції.</p>
+    </section>
+  </main>
+</body>
+</html>

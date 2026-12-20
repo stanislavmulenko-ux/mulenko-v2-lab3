@@ -1,0 +1,147 @@
+/* Лабораторна робота №3 – оформлення сторінки з метеоданими */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eaf6fd;
+  color: #1d2b36;
+}
+
+.panel {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 14px 24px;
+  background: linear-gradient(90deg, #ff8a3d, #ffb347);
+  color: #2b1300;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.panel h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.panel p {
+  margin: 4px 0;
+  max-width: 900px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.controls button {
+  padding: 8px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #b3261e;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #8c1d17;
+}
+
+.controls select {
+  padding: 4px;
+}
+
+.back {
+  margin-left: auto;
+  color: #2b1300;
+}
+
+.result {
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 6px;
+  max-height: 210px;
+  overflow: auto;
+}
+
+.result .answer {
+  font-size: 18px;
+}
+
+.top {
+  margin: 4px 0;
+  columns: 2;
+}
+
+.meteo {
+  margin: 16px 24px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.meteo th,
+.meteo td {
+  padding: 2px 8px;
+  border: 1px solid #9cc7e0;
+}
+
+.meteo th {
+  background: #2d6f99;
+  color: #ffffff;
+}
+
+.meteo tr.hot td {
+  background: #ffe0b3;
+}
+
+.meteo tr.hottest td {
+  background: #ff7043;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Сторінка опису */
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.page h1 {
+  color: #b3261e;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bookmarklet {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #2d6f99;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.go {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  background: #b3261e;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+code {
+  background: #eef2f5;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
